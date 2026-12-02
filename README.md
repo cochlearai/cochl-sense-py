@@ -21,7 +21,7 @@ The library exposes two API classes; pick the one that matches your task.
 | `IntegratedApi` | All-in-one analysis: Sound Event Detection + Speech Analysis + Audio Insights in one request. Enable only the services you need. | Project key (`X-Api-Key`) |
 | `SpeakerProfileApi` | Register / list / recognize / delete voice profiles used by Speech Analysis. | Organization key (`X-Org-Key`) |
 
-**Project keys** are per-project (Dashboard → Projects → *your project* → **Settings**). **Organization keys** apply across the whole organization (Dashboard → **Organization**).
+**Project keys** are per-project (Dashboard → Projects → *your project* → **Settings**). **Organization keys** apply across the whole organization (Dashboard → **Speaker Profiles** → **Account key**; click **Enable** there first if the page asks).
 
 Project keys do not expire — rotate them by regenerating from the project's **Settings** tab.
 
