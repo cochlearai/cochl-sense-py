@@ -10,8 +10,9 @@ This script demonstrates four operations on the API. They are wrapped in
 separate helpers so you can call only the ones you need from `main`.
 
 Auth note: `SpeakerProfileApi` takes the **organization key**
-(`X-Org-Key`), not a project key. Find it on the Dashboard's
-**Organization** tab.
+(`X-Org-Key`), not a project key. Find it as **Account key** at the
+bottom of the Dashboard's **Speaker Profiles** page (click **Enable**
+there first if the page asks).
 
 Upload size limit: 10 MB per file for `add_new_voice` and `recognize`.
 
@@ -46,7 +47,7 @@ def delete(api: SpeakerProfileApi, speaker_name: str) -> None:
 
 def main():
     api = SpeakerProfileApi(
-        'YOUR_ORGANIZATION_KEY',  # Dashboard → Organization tab.
+        'YOUR_ORGANIZATION_KEY',  # Dashboard → Speaker Profiles → Account key.
     )
 
     # Typical flow: register a speaker, list profiles to confirm, recognize
